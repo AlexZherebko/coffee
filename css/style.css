@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+}
+
+body{
+    font-family: "Railway", sans-serif;
+    font-weight: 500;
+    background-color: whitesmoke
+
+}
+
+.header{
+    
+    height: 400px;
+    background-image: url("/WEB/cofee/img/Image20260409121624.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;/*как хочешь так и растяни до упора*/
+    align-content: center;
+
+}
+
+h1{
+    font-size: 100px;
+    font-family: "Covered By Your Grace", cursive;
+    color: rgba(140, 63, 0,0.2);
+    text-align: center;
+
+}
+.main > ul/*ul ребенок*/{
+    list-style: none;
+    padding: 0;
+}
+
+/*****************************************************************/
+
+
+.main li/*li внук*/{
+    margin: 100px 0;
+    border-bottom: 1px solid rgb(11, 15, 126);
+
+}
+/*****************************************************************/
+
+.main li > h2{
+    
+    font-size: 28px;
+    font-weight: 700;
+    background-color: #aa8eb8;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+.main li > p{
+    text-indent: 30px;
+    padding: 0 10px;
+    color: #454;
+    font-weight: 500;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.main li > a{
+    
+    text-decoration: none;
+    padding: 0 10px;
+    background-color: rgb(206, 202, 202);
+    font-weight: 600 px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
